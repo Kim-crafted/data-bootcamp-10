@@ -1,6 +1,6 @@
 # Python Projects
 1. Analyzing Sales Data
-   - [Datalore](https://datalore.jetbrains.com/notebook/6p5M3uepQMNuwt0WOnwE8B/iagKQ1d8Ei8wjlVuG5Hq4R)
+   - [Datalore](https://datalore.jetbrains.com/notebook/6p5M3uepQMNuwt0WOnwE8B/13m8RwHvPKYXJacnIeZEyI)
 2. Pao Ying Chub Game
    - [Script](https://github.com/Kim-crafted/data-bootcamp-10/blob/main/Python/pao_ying_chub.py)
    - [Open in Colab](https://colab.research.google.com/drive/1NSdeN4OPpR-OqIQy4WFFwnucZOuAblzM?usp=sharing)
